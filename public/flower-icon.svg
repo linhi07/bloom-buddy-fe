@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#d946ef;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Flower petals -->
+  <circle cx="50" cy="50" r="6" fill="#fbbf24"/>
+  <circle cx="30" cy="35" r="12" fill="url(#grad1)" opacity="0.9"/>
+  <circle cx="70" cy="35" r="12" fill="url(#grad1)" opacity="0.9"/>
+  <circle cx="25" cy="55" r="10" fill="#f472b6" opacity="0.85"/>
+  <circle cx="75" cy="55" r="10" fill="#c026d3" opacity="0.85"/>
+  <circle cx="42" cy="70" r="9" fill="#f43f5e" opacity="0.8"/>
+  <circle cx="58" cy="70" r="9" fill="#e11d48" opacity="0.8"/>
+  
+  <!-- Stem -->
+  <path d="M 50 50 Q 45 75 48 90" stroke="#10b981" stroke-width="4" fill="none"/>
+  <path d="M 50 50 Q 55 75 52 90" stroke="#059669" stroke-width="4" fill="none"/>
+  
+  <!-- Leaves -->
+  <ellipse cx="42" cy="70" rx="8" ry="4" fill="#10b981" opacity="0.6" transform="rotate(-30 42 70)"/>
+  <ellipse cx="58" cy="75" rx="8" ry="4" fill="#059669" opacity="0.6" transform="rotate(30 58 75)"/>
+</svg>
